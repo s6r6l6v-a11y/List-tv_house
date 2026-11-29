@@ -208,20 +208,12 @@
     "number": 26
   },
   {
-    "name": "TV Brasil Oeste (720p)",
+    "name": "TV Cultura",
     "category": "TV Aberta",
     "logo": "",
-    "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+    "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
     "quality": "HLS HD",
     "number": 27
-  },
-  {
-    "name": "TV Câmara (1080p)",
-    "category": "TV Aberta",
-    "logo": "",
-    "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-    "quality": "HLS HD",
-    "number": 28
   },
   {
     "name": "TV Gazeta (720p)",
@@ -229,7 +221,7 @@
     "logo": "",
     "url": "http://186.219.52.187/gazeta/index.m3u8",
     "quality": "HLS HD",
-    "number": 29
+    "number": 28
   },
   {
     "name": "TV Senado (720p)",
@@ -237,7 +229,7 @@
     "logo": "",
     "url": "http://170.83.16.50/TV_SENADO/index.m3u8",
     "quality": "HLS HD",
-    "number": 30
+    "number": 29
   },
   {
     "name": "BM&C News (720p)",
@@ -245,7 +237,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8",
     "quality": "HLS HD",
-    "number": 31
+    "number": 30
   },
   {
     "name": "CBS News (720p)",
@@ -253,7 +245,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-62310f66d5888f0007534342.m3u8",
     "quality": "HLS HD",
-    "number": 32
+    "number": 31
   },
   {
     "name": "Euronews Portuguese (720p)",
@@ -261,7 +253,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
     "quality": "HLS HD",
-    "number": 33
+    "number": 32
   },
   {
     "name": "J3NEWS TV",
@@ -269,7 +261,7 @@
     "logo": "",
     "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 34
+    "number": 33
   },
   {
     "name": "Pluto TV Record News (720p)",
@@ -277,7 +269,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8",
     "quality": "HLS HD",
-    "number": 35
+    "number": 34
   },
   {
     "name": "TVídeoNews (720p) [Not 24/7]",
@@ -285,7 +277,7 @@
     "logo": "",
     "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 36
+    "number": 35
   },
   {
     "name": "ESPN (1080p)",
@@ -293,7 +285,7 @@
     "logo": "",
     "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
     "quality": "HLS HD",
-    "number": 37
+    "number": 36
   },
   {
     "name": "ESPN 3 (720p)",
@@ -301,7 +293,7 @@
     "logo": "",
     "url": "http://181.78.197.59:8000/play/a081/index.m3u8",
     "quality": "HLS HD",
-    "number": 38
+    "number": 37
   },
   {
     "name": "ESPN 4 (1080p)",
@@ -309,7 +301,7 @@
     "logo": "",
     "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
     "quality": "HLS HD",
-    "number": 39
+    "number": 38
   },
   {
     "name": "Pluto TV Esportes",
@@ -317,7 +309,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
     "quality": "HLS HD",
-    "number": 40
+    "number": 39
   },
   {
     "name": "Filmelier TV",
@@ -325,7 +317,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8",
     "quality": "HLS HD",
-    "number": 41
+    "number": 40
   },
   {
     "name": "Filmes Suspense",
@@ -333,7 +325,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8",
     "quality": "HLS HD",
-    "number": 42
+    "number": 41
   },
   {
     "name": "Jornada nas Estrelas Deep Space Nine",
@@ -341,7 +333,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8",
     "quality": "HLS HD",
-    "number": 43
+    "number": 42
   },
   {
     "name": "Kuriakos Cine (1080p)",
@@ -349,7 +341,7 @@
     "logo": "",
     "url": "https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 44
+    "number": 43
   },
   {
     "name": "Pluto TV Cine Clássicos",
@@ -357,7 +349,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8",
     "quality": "HLS HD",
-    "number": 45
+    "number": 44
   },
   {
     "name": "Pluto TV Cine Comédia",
@@ -365,7 +357,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8",
     "quality": "HLS HD",
-    "number": 46
+    "number": 45
   },
   {
     "name": "Pluto TV Cine Comédia Romântica",
@@ -373,7 +365,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8",
     "quality": "HLS HD",
-    "number": 47
+    "number": 46
   },
   {
     "name": "Pluto TV Cine Crime",
@@ -381,7 +373,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8",
     "quality": "HLS HD",
-    "number": 48
+    "number": 47
   },
   {
     "name": "Pluto TV Cine Drama",
@@ -389,7 +381,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8",
     "quality": "HLS HD",
-    "number": 49
+    "number": 48
   },
   {
     "name": "Pluto TV Cine Família",
@@ -397,7 +389,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8",
     "quality": "HLS HD",
-    "number": 50
+    "number": 49
   },
   {
     "name": "Pluto TV Cine Inspiração",
@@ -405,7 +397,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8",
     "quality": "HLS HD",
-    "number": 51
+    "number": 50
   },
   {
     "name": "Pluto TV Cine Romance",
@@ -413,7 +405,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8",
     "quality": "HLS HD",
-    "number": 52
+    "number": 51
   },
   {
     "name": "Pluto TV Cine Sucessos",
@@ -421,7 +413,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8",
     "quality": "HLS HD",
-    "number": 53
+    "number": 52
   },
   {
     "name": "Pluto TV Cine Terror",
@@ -429,7 +421,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8",
     "quality": "HLS HD",
-    "number": 54
+    "number": 53
   },
   {
     "name": "Pluto TV Filmes Aventura",
@@ -437,7 +429,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8",
     "quality": "HLS HD",
-    "number": 55
+    "number": 54
   },
   {
     "name": "Pluto TV Filmes Ação",
@@ -445,7 +437,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8",
     "quality": "HLS HD",
-    "number": 56
+    "number": 55
   },
   {
     "name": "Pluto TV Filmes de Luta",
@@ -453,7 +445,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8",
     "quality": "HLS HD",
-    "number": 57
+    "number": 56
   },
   {
     "name": "Pluto TV Filmes Nacionais",
@@ -461,7 +453,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8",
     "quality": "HLS HD",
-    "number": 58
+    "number": 57
   },
   {
     "name": "Sony Channel (720p)",
@@ -469,7 +461,7 @@
     "logo": "",
     "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
     "quality": "HLS HD",
-    "number": 59
+    "number": 58
   },
   {
     "name": "Telecine Cult",
@@ -477,7 +469,7 @@
     "logo": "",
     "url": "http://45.185.15.154:9080/stream/64/index.m3u8",
     "quality": "HLS HD",
-    "number": 60
+    "number": 59
   },
   {
     "name": "Telecine Fun",
@@ -485,7 +477,7 @@
     "logo": "",
     "url": "http://45.185.15.154:9080/stream/63/index.m3u8",
     "quality": "HLS HD",
-    "number": 61
+    "number": 60
   },
   {
     "name": "Telecine Premium",
@@ -493,7 +485,7 @@
     "logo": "",
     "url": "http://45.185.15.154:9080/stream/28/index.m3u8",
     "quality": "HLS HD",
-    "number": 62
+    "number": 61
   },
   {
     "name": "Telecine Touch",
@@ -501,7 +493,7 @@
     "logo": "",
     "url": "http://45.185.15.154:9080/stream/29/index.m3u8",
     "quality": "HLS HD",
-    "number": 63
+    "number": 62
   },
   {
     "name": "The Walking Dead by AMC (720p)",
@@ -509,7 +501,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-678aa104680721c77c506746.m3u8",
     "quality": "HLS HD",
-    "number": 64
+    "number": 63
   },
   {
     "name": "TV Universal (480p)",
@@ -517,7 +509,7 @@
     "logo": "",
     "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 65
+    "number": 64
   },
   {
     "name": "Gospel Cartoon (360p)",
@@ -525,7 +517,7 @@
     "logo": "",
     "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 66
+    "number": 65
   },
   {
     "name": "Kuriakos Kids (1080p)",
@@ -533,7 +525,7 @@
     "logo": "",
     "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 67
+    "number": 66
   },
   {
     "name": "Nickelodeon (480p)",
@@ -541,7 +533,7 @@
     "logo": "",
     "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 68
+    "number": 67
   },
   {
     "name": "Nickelodeon Clássico (720p)",
@@ -549,7 +541,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
     "quality": "HLS HD",
-    "number": 69
+    "number": 68
   },
   {
     "name": "Nickelodeon iCarly",
@@ -557,7 +549,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8",
     "quality": "HLS HD",
-    "number": 70
+    "number": 69
   },
   {
     "name": "Nickelodeon Teen (720p)",
@@ -565,7 +557,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8",
     "quality": "HLS HD",
-    "number": 71
+    "number": 70
   },
   {
     "name": "Nickelodeon Toons (720p)",
@@ -573,7 +565,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
     "quality": "HLS HD",
-    "number": 72
+    "number": 71
   },
   {
     "name": "O Reino Infantil",
@@ -581,7 +573,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
     "quality": "HLS HD",
-    "number": 73
+    "number": 72
   },
   {
     "name": "Pluto TV Desenhos Clássicos",
@@ -589,7 +581,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8",
     "quality": "HLS HD",
-    "number": 74
+    "number": 73
   },
   {
     "name": "Pluto TV Kids",
@@ -597,7 +589,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8",
     "quality": "HLS HD",
-    "number": 75
+    "number": 74
   },
   {
     "name": "Pluto TV Kids Club",
@@ -605,7 +597,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8",
     "quality": "HLS HD",
-    "number": 76
+    "number": 75
   },
   {
     "name": "Retro Cartoon (720p)",
@@ -613,7 +605,7 @@
     "logo": "",
     "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
     "quality": "HLS HD",
-    "number": 77
+    "number": 76
   },
   {
     "name": "A Caçadora de Relíquias",
@@ -621,7 +613,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8",
     "quality": "HLS HD",
-    "number": 78
+    "number": 77
   },
   {
     "name": "A Feiticeira",
@@ -629,7 +621,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8",
     "quality": "HLS HD",
-    "number": 79
+    "number": 78
   },
   {
     "name": "Acumuladores Obsessivos",
@@ -637,7 +629,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8",
     "quality": "HLS HD",
-    "number": 80
+    "number": 79
   },
   {
     "name": "Adrenalina Pura TV",
@@ -645,7 +637,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8",
     "quality": "HLS HD",
-    "number": 81
+    "number": 80
   },
   {
     "name": "Assombrações",
@@ -653,7 +645,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-620d1512c7986a0007220213.m3u8",
     "quality": "HLS HD",
-    "number": 82
+    "number": 81
   },
   {
     "name": "Avatar: A lenda de Aang",
@@ -661,7 +653,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8",
     "quality": "HLS HD",
-    "number": 83
+    "number": 82
   },
   {
     "name": "Baby Shark TV",
@@ -669,7 +661,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8",
     "quality": "HLS HD",
-    "number": 84
+    "number": 83
   },
   {
     "name": "BET Pluto TV",
@@ -677,7 +669,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
     "quality": "HLS HD",
-    "number": 85
+    "number": 84
   },
   {
     "name": "Beyblade",
@@ -685,7 +677,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8",
     "quality": "HLS HD",
-    "number": 86
+    "number": 85
   },
   {
     "name": "Bob Esponja Calça Quadrada (720p)",
@@ -693,7 +685,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8",
     "quality": "HLS HD",
-    "number": 87
+    "number": 86
   },
   {
     "name": "Boruto: Naruto Next Generations",
@@ -701,7 +693,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8",
     "quality": "HLS HD",
-    "number": 88
+    "number": 87
   },
   {
     "name": "Caçadores de Óvnis",
@@ -709,7 +701,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-656e2a10954b020008ed167c.m3u8",
     "quality": "HLS HD",
-    "number": 89
+    "number": 88
   },
   {
     "name": "Charmed: Jovens Bruxas",
@@ -717,7 +709,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8",
     "quality": "HLS HD",
-    "number": 90
+    "number": 89
   },
   {
     "name": "Clube do Terror",
@@ -725,7 +717,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-64e501eec630a900088ed0f8.m3u8",
     "quality": "HLS HD",
-    "number": 91
+    "number": 90
   },
   {
     "name": "Cocoricó",
@@ -733,7 +725,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8",
     "quality": "HLS HD",
-    "number": 92
+    "number": 91
   },
   {
     "name": "Comedy Central Pluto TV",
@@ -741,7 +733,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8",
     "quality": "HLS HD",
-    "number": 93
+    "number": 92
   },
   {
     "name": "Comedy Central South Park",
@@ -749,7 +741,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8",
     "quality": "HLS HD",
-    "number": 94
+    "number": 93
   },
   {
     "name": "CSI: Miami",
@@ -757,7 +749,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8",
     "quality": "HLS HD",
-    "number": 95
+    "number": 94
   },
   {
     "name": "Death Note",
@@ -765,7 +757,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-625464a945b6a200079257d1.m3u8",
     "quality": "HLS HD",
-    "number": 96
+    "number": 95
   },
   {
     "name": "Detetives Médicos",
@@ -773,7 +765,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8",
     "quality": "HLS HD",
-    "number": 97
+    "number": 96
   },
   {
     "name": "Diff’rent Strokes Arnold",
@@ -781,7 +773,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8",
     "quality": "HLS HD",
-    "number": 98
+    "number": 97
   },
   {
     "name": "Estado Paranormal",
@@ -789,7 +781,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-656e2a81954b020008ed17a4.m3u8",
     "quality": "HLS HD",
-    "number": 99
+    "number": 98
   },
   {
     "name": "FailArmy",
@@ -797,7 +789,7 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8",
     "quality": "HLS HD",
-    "number": 100
+    "number": 99
   },
   {
     "name": "FIFA+",
@@ -805,13 +797,21 @@
     "logo": "",
     "url": "https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8",
     "quality": "HLS HD",
-    "number": 101
+    "number": 100
   },
   {
     "name": "Homeful (720p)",
     "category": "Pluto TV",
     "logo": "",
     "url": "https://jmp2.uk/plu-67603668f433320008760af1.m3u8",
+    "quality": "HLS HD",
+    "number": 101
+  },
+  {
+    "name": "Hunter x Hunter",
+    "category": "Pluto TV",
+    "logo": "",
+    "url": "https://jmp2.uk/plu-65d9167818036500080e8780.m3u8",
     "quality": "HLS HD",
     "number": 102
   },
@@ -2088,18 +2088,18 @@
     "number": 261
   },
   {
-    "name": "SOU TV (720p)",
-    "category": "Variedades",
-    "logo": "",
-    "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
-    "quality": "HLS HD",
-    "number": 262
-  },
-  {
     "name": "STZ TV (1080p)",
     "category": "Variedades",
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
+    "quality": "HLS HD",
+    "number": 262
+  },
+  {
+    "name": "TCM 10 HD (1080p)",
+    "category": "Variedades",
+    "logo": "",
+    "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
     "quality": "HLS HD",
     "number": 263
   },
@@ -2120,12 +2120,20 @@
     "number": 265
   },
   {
+    "name": "TV Alternativa (410p)",
+    "category": "Variedades",
+    "logo": "",
+    "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
+    "quality": "HLS HD",
+    "number": 266
+  },
+  {
     "name": "TV Arapuan (720p)",
     "category": "Variedades",
     "logo": "",
     "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 266
+    "number": 267
   },
   {
     "name": "TV Bahia (1080i)",
@@ -2133,7 +2141,7 @@
     "logo": "",
     "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
     "quality": "HLS HD",
-    "number": 267
+    "number": 268
   },
   {
     "name": "TV Brusque (720p)",
@@ -2141,7 +2149,7 @@
     "logo": "",
     "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 268
+    "number": 269
   },
   {
     "name": "TV CAJUI WEB (720p)",
@@ -2149,7 +2157,7 @@
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 269
+    "number": 270
   },
   {
     "name": "TV Cancao Nova (720p)",
@@ -2157,7 +2165,7 @@
     "logo": "",
     "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
     "quality": "HLS HD",
-    "number": 270
+    "number": 271
   },
   {
     "name": "TV Caravelas (1080p)",
@@ -2165,7 +2173,7 @@
     "logo": "",
     "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 271
+    "number": 272
   },
   {
     "name": "TV Cidade Verde Cuiaba",
@@ -2173,7 +2181,7 @@
     "logo": "",
     "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
     "quality": "HLS HD",
-    "number": 272
+    "number": 273
   },
   {
     "name": "TV Clube (720p)",
@@ -2181,7 +2189,7 @@
     "logo": "",
     "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 273
+    "number": 274
   },
   {
     "name": "TV Curuça (360p)",
@@ -2189,7 +2197,7 @@
     "logo": "",
     "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 274
+    "number": 275
   },
   {
     "name": "TV Difusao (720p)",
@@ -2197,7 +2205,7 @@
     "logo": "",
     "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 275
+    "number": 276
   },
   {
     "name": "TV Evangelizar (720p)",
@@ -2205,7 +2213,7 @@
     "logo": "",
     "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8",
     "quality": "HLS HD",
-    "number": 276
+    "number": 277
   },
   {
     "name": "TV Grande Natal (1080p)",
@@ -2213,21 +2221,13 @@
     "logo": "",
     "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8",
     "quality": "HLS HD",
-    "number": 277
+    "number": 278
   },
   {
     "name": "TV Guarapari (720p)",
     "category": "Variedades",
     "logo": "",
     "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
-    "quality": "HLS HD",
-    "number": 278
-  },
-  {
-    "name": "TV Guará (720p) [Not 24/7]",
-    "category": "Variedades",
-    "logo": "",
-    "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
     "quality": "HLS HD",
     "number": 279
   },
@@ -2248,12 +2248,20 @@
     "number": 281
   },
   {
+    "name": "TV Litoral RN (720p)",
+    "category": "Variedades",
+    "logo": "",
+    "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
+    "quality": "HLS HD",
+    "number": 282
+  },
+  {
     "name": "TV Maanaim (720p) [Not 24/7]",
     "category": "Variedades",
     "logo": "",
     "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8",
     "quality": "HLS HD",
-    "number": 282
+    "number": 283
   },
   {
     "name": "TV Mais Maricá (1080p)",
@@ -2261,7 +2269,7 @@
     "logo": "",
     "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 283
+    "number": 284
   },
   {
     "name": "TV Marajoara (720p)",
@@ -2269,7 +2277,7 @@
     "logo": "",
     "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 284
+    "number": 285
   },
   {
     "name": "TV Metropole (720p) [Not 24/7]",
@@ -2277,7 +2285,7 @@
     "logo": "",
     "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 285
+    "number": 286
   },
   {
     "name": "TV Padre Cicero (720p)",
@@ -2285,7 +2293,7 @@
     "logo": "",
     "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 286
+    "number": 287
   },
   {
     "name": "TV Pai Eterno (720p)",
@@ -2293,7 +2301,7 @@
     "logo": "",
     "url": "http://186.219.52.187/pai_eterno/index.m3u8",
     "quality": "HLS HD",
-    "number": 287
+    "number": 288
   },
   {
     "name": "TV Paraná Turismo (720p) [Not 24/7]",
@@ -2301,21 +2309,13 @@
     "logo": "",
     "url": "http://200.189.113.201/hls/tve.m3u8",
     "quality": "HLS HD",
-    "number": 288
+    "number": 289
   },
   {
     "name": "TV Passo Fundo (720p)",
     "category": "Variedades",
     "logo": "",
     "url": "https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8",
-    "quality": "HLS HD",
-    "number": 289
-  },
-  {
-    "name": "TV Petropolis (720p)",
-    "category": "Variedades",
-    "logo": "",
-    "url": "https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8",
     "quality": "HLS HD",
     "number": 290
   },
