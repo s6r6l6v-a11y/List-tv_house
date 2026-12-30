@@ -1,11 +1,19 @@
 [
   {
+    "name": "Band Sports (720p)",
+    "category": "TV Aberta",
+    "logo": "",
+    "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
+    "quality": "HLS HD",
+    "number": 1
+  },
+  {
     "name": "Canal Futura (720p)",
     "category": "TV Aberta",
     "logo": "",
     "url": "http://170.83.16.50/FUTURA/index.m3u8",
     "quality": "HLS HD",
-    "number": 1
+    "number": 2
   },
   {
     "name": "CNN Brasil (720p)",
@@ -13,7 +21,7 @@
     "logo": "",
     "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
     "quality": "HLS HD",
-    "number": 2
+    "number": 3
   },
   {
     "name": "COM Brasil (1080p) [Not 24/7]",
@@ -21,7 +29,7 @@
     "logo": "",
     "url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 3
+    "number": 4
   },
   {
     "name": "COM Brasil (720p)",
@@ -29,7 +37,7 @@
     "logo": "",
     "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8",
     "quality": "HLS HD",
-    "number": 4
+    "number": 5
   },
   {
     "name": "Comedy Central Brasil (480p)",
@@ -37,7 +45,7 @@
     "logo": "",
     "url": "https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 5
+    "number": 6
   },
   {
     "name": "ConecTV Brasil (720p)",
@@ -45,7 +53,7 @@
     "logo": "",
     "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
     "quality": "HLS HD",
-    "number": 6
+    "number": 7
   },
   {
     "name": "Cultura Fast (720p)",
@@ -53,7 +61,7 @@
     "logo": "",
     "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
     "quality": "HLS HD",
-    "number": 7
+    "number": 8
   },
   {
     "name": "MBC Brasil TV",
@@ -61,7 +69,7 @@
     "logo": "",
     "url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 8
+    "number": 9
   },
   {
     "name": "Rede Brasil (1080p)",
@@ -69,7 +77,7 @@
     "logo": "",
     "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
     "quality": "HLS HD",
-    "number": 9
+    "number": 10
   },
   {
     "name": "RedeTV! Parana (1080p)",
@@ -77,7 +85,7 @@
     "logo": "",
     "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 10
+    "number": 11
   },
   {
     "name": "RIT TV (1080p)",
@@ -85,7 +93,7 @@
     "logo": "",
     "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8",
     "quality": "HLS HD",
-    "number": 11
+    "number": 12
   },
   {
     "name": "SBT Interior (720p)",
@@ -93,7 +101,7 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 12
+    "number": 13
   },
   {
     "name": "SBT Nacional (1080p)",
@@ -101,7 +109,7 @@
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
     "quality": "HLS HD",
-    "number": 13
+    "number": 14
   },
   {
     "name": "SBT Nacional (720p)",
@@ -109,7 +117,7 @@
     "logo": "",
     "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 14
+    "number": 15
   },
   {
     "name": "SBT News (720p)",
@@ -117,7 +125,7 @@
     "logo": "",
     "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
     "quality": "HLS HD",
-    "number": 15
+    "number": 16
   },
   {
     "name": "SBT Nova Mutum (818p)",
@@ -125,7 +133,7 @@
     "logo": "",
     "url": "https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 16
+    "number": 17
   },
   {
     "name": "Times Brasil (720p)",
@@ -133,7 +141,7 @@
     "logo": "",
     "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 17
+    "number": 18
   },
   {
     "name": "Tooncast Brasil",
@@ -141,7 +149,7 @@
     "logo": "",
     "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 18
+    "number": 19
   },
   {
     "name": "TV A Critica (1080p)",
@@ -149,7 +157,7 @@
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 19
+    "number": 20
   },
   {
     "name": "TV Aparecida (1080p) [Not 24/7]",
@@ -157,21 +165,13 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 20
+    "number": 21
   },
   {
     "name": "TV Cultura",
     "category": "TV Aberta",
     "logo": "",
     "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
-    "quality": "HLS HD",
-    "number": 21
-  },
-  {
-    "name": "TV Câmara (1080p)",
-    "category": "TV Aberta",
-    "logo": "",
-    "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
     "quality": "HLS HD",
     "number": 22
   },
@@ -392,12 +392,28 @@
     "number": 49
   },
   {
+    "name": "Boruto: Naruto Next Generations",
+    "category": "Pluto TV",
+    "logo": "",
+    "url": "https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8",
+    "quality": "HLS HD",
+    "number": 50
+  },
+  {
+    "name": "Caçadores de Óvnis",
+    "category": "Pluto TV",
+    "logo": "",
+    "url": "https://jmp2.uk/plu-656e2a10954b020008ed167c.m3u8",
+    "quality": "HLS HD",
+    "number": 51
+  },
+  {
     "name": "AWTV (1080p) [Geo-blocked]",
     "category": "Documentários",
     "logo": "",
     "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
     "quality": "HLS HD",
-    "number": 50
+    "number": 52
   },
   {
     "name": "+MaisUm (720p)",
@@ -405,15 +421,7 @@
     "logo": "",
     "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
     "quality": "HLS HD",
-    "number": 51
-  },
-  {
-    "name": "1001 Noites (480p)",
-    "category": "Variedades",
-    "logo": "",
-    "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-    "quality": "HLS HD",
-    "number": 52
+    "number": 53
   },
   {
     "name": "Adesso TV (720p)",
@@ -421,7 +429,7 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 53
+    "number": 54
   },
   {
     "name": "AgroCanal (720p)",
@@ -429,7 +437,7 @@
     "logo": "",
     "url": "http://186.219.52.187/agro_canal/index.m3u8",
     "quality": "HLS HD",
-    "number": 54
+    "number": 55
   },
   {
     "name": "Amazon Sat (1080p)",
@@ -437,7 +445,7 @@
     "logo": "",
     "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
     "quality": "HLS HD",
-    "number": 55
+    "number": 56
   },
   {
     "name": "Araruna TV (614p)",
@@ -445,7 +453,7 @@
     "logo": "",
     "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 56
+    "number": 57
   },
   {
     "name": "Aratu On (1080p)",
@@ -453,7 +461,7 @@
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 57
+    "number": 58
   },
   {
     "name": "AXN (720p)",
@@ -461,7 +469,7 @@
     "logo": "",
     "url": "http://170.83.16.50/AXN/index.m3u8",
     "quality": "HLS HD",
-    "number": 58
+    "number": 59
   },
   {
     "name": "Bem Mais TV (1080p)",
@@ -469,7 +477,7 @@
     "logo": "",
     "url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 59
+    "number": 60
   },
   {
     "name": "Boas Novas (1080p)",
@@ -477,7 +485,7 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 60
+    "number": 61
   },
   {
     "name": "Canal 25 Jundiaí (404p) [Not 24/7]",
@@ -485,7 +493,7 @@
     "logo": "",
     "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
     "quality": "HLS HD",
-    "number": 61
+    "number": 62
   },
   {
     "name": "Canal 38 (720p)",
@@ -493,7 +501,7 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 62
+    "number": 63
   },
   {
     "name": "Canal do Boi (720p)",
@@ -501,7 +509,7 @@
     "logo": "",
     "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8",
     "quality": "HLS HD",
-    "number": 63
+    "number": 64
   },
   {
     "name": "Canal Educação (720p)",
@@ -509,7 +517,7 @@
     "logo": "",
     "url": "https://canaleducacao-stream.ebc.com.br/index.m3u8",
     "quality": "HLS HD",
-    "number": 64
+    "number": 65
   },
   {
     "name": "Canal FDR (1080p)",
@@ -517,7 +525,7 @@
     "logo": "",
     "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8",
     "quality": "HLS HD",
-    "number": 65
+    "number": 66
   },
   {
     "name": "Canal Metropolitano de Noticias",
@@ -525,7 +533,7 @@
     "logo": "",
     "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 66
+    "number": 67
   },
   {
     "name": "Canal Rural (720p)",
@@ -533,7 +541,7 @@
     "logo": "",
     "url": "http://186.219.52.187/canal_rural/index.m3u8",
     "quality": "HLS HD",
-    "number": 67
+    "number": 68
   },
   {
     "name": "Canal Sete (1080p)",
@@ -541,7 +549,7 @@
     "logo": "",
     "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 68
+    "number": 69
   },
   {
     "name": "Canal UOL (1080p)",
@@ -549,7 +557,7 @@
     "logo": "",
     "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
     "quality": "HLS HD",
-    "number": 69
+    "number": 70
   },
   {
     "name": "Catve FM (720p) [Not 24/7]",
@@ -557,7 +565,7 @@
     "logo": "",
     "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 70
+    "number": 71
   },
   {
     "name": "Catve Master TV (720p) [Not 24/7]",
@@ -565,7 +573,7 @@
     "logo": "",
     "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 71
+    "number": 72
   },
   {
     "name": "Catve2 (720p)",
@@ -573,7 +581,7 @@
     "logo": "",
     "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 72
+    "number": 73
   },
   {
     "name": "Chroma TV (480p)",
@@ -581,7 +589,7 @@
     "logo": "",
     "url": "https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 73
+    "number": 74
   },
   {
     "name": "CINDIE TV (1080p)",
@@ -589,7 +597,7 @@
     "logo": "",
     "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
     "quality": "HLS HD",
-    "number": 74
+    "number": 75
   },
   {
     "name": "Cinturao Verde",
@@ -597,7 +605,7 @@
     "logo": "",
     "url": "https://play.redecinturaoverde.com.br/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 75
+    "number": 76
   },
   {
     "name": "Classique TV (360p)",
@@ -605,7 +613,7 @@
     "logo": "",
     "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 76
+    "number": 77
   },
   {
     "name": "Conecta Mais TV (720p)",
@@ -613,7 +621,7 @@
     "logo": "",
     "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8",
     "quality": "HLS HD",
-    "number": 77
+    "number": 78
   },
   {
     "name": "Conexao TV (720p)",
@@ -621,7 +629,7 @@
     "logo": "",
     "url": "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 78
+    "number": 79
   },
   {
     "name": "Conexão TV (720p)",
@@ -629,7 +637,7 @@
     "logo": "",
     "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 79
+    "number": 80
   },
   {
     "name": "Demais TV (720p)",
@@ -637,7 +645,7 @@
     "logo": "",
     "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 80
+    "number": 81
   },
   {
     "name": "Despertar TV (720p)",
@@ -645,7 +653,7 @@
     "logo": "",
     "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
     "quality": "HLS HD",
-    "number": 81
+    "number": 82
   },
   {
     "name": "Elemental Channel",
@@ -653,7 +661,7 @@
     "logo": "",
     "url": "https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 82
+    "number": 83
   },
   {
     "name": "ElyTV (360p)",
@@ -661,7 +669,7 @@
     "logo": "",
     "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 83
+    "number": 84
   },
   {
     "name": "EUTV (1080p)",
@@ -669,7 +677,7 @@
     "logo": "",
     "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8",
     "quality": "HLS HD",
-    "number": 84
+    "number": 85
   },
   {
     "name": "EUTV (720p)",
@@ -677,7 +685,7 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 85
+    "number": 86
   },
   {
     "name": "Fala Litoral (480p)",
@@ -685,7 +693,15 @@
     "logo": "",
     "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 86
+    "number": 87
+  },
+  {
+    "name": "Fish TV (720p)",
+    "category": "Variedades",
+    "logo": "",
+    "url": "http://170.83.16.50/FISH_TV/index.m3u8",
+    "quality": "HLS HD",
+    "number": 88
   },
   {
     "name": "Fonte TV",
@@ -693,7 +709,7 @@
     "logo": "",
     "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
     "quality": "HLS HD",
-    "number": 87
+    "number": 89
   },
   {
     "name": "Fonte TV (1080p) [Not 24/7]",
@@ -701,7 +717,7 @@
     "logo": "",
     "url": "http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8",
     "quality": "HLS HD",
-    "number": 88
+    "number": 90
   },
   {
     "name": "ge Fast (1080p)",
@@ -709,7 +725,7 @@
     "logo": "",
     "url": "https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 89
+    "number": 91
   },
   {
     "name": "Geekdot (720p)",
@@ -717,7 +733,7 @@
     "logo": "",
     "url": "https://stream.ichibantv.com:3764/hybrid/play.m3u8",
     "quality": "HLS HD",
-    "number": 90
+    "number": 92
   },
   {
     "name": "Gospel Movie TV (360p)",
@@ -725,7 +741,7 @@
     "logo": "",
     "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 91
+    "number": 93
   },
   {
     "name": "IMPD TV Worldwide (1080p)",
@@ -733,7 +749,7 @@
     "logo": "",
     "url": "https://igrejamundial.nuvemplay.live/hls/stream.m3u8",
     "quality": "HLS HD",
-    "number": 92
+    "number": 94
   },
   {
     "name": "ISTV (720p) [Not 24/7]",
@@ -741,7 +757,7 @@
     "logo": "",
     "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 93
+    "number": 95
   },
   {
     "name": "KpopTV Play (720p)",
@@ -749,7 +765,7 @@
     "logo": "",
     "url": "https://live.kpoptv.top/cdn/index.m3u8",
     "quality": "HLS HD",
-    "number": 94
+    "number": 96
   },
   {
     "name": "L!ke (1080p)",
@@ -757,7 +773,7 @@
     "logo": "",
     "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
     "quality": "HLS HD",
-    "number": 95
+    "number": 97
   },
   {
     "name": "Lamore Rock Show WebTV (720p)",
@@ -765,7 +781,7 @@
     "logo": "",
     "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 96
+    "number": 98
   },
   {
     "name": "Loading (720p)",
@@ -773,7 +789,7 @@
     "logo": "",
     "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 97
+    "number": 99
   },
   {
     "name": "Nova Era TV (1080p) [Not 24/7]",
@@ -781,7 +797,7 @@
     "logo": "",
     "url": "http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8",
     "quality": "HLS HD",
-    "number": 98
+    "number": 100
   },
   {
     "name": "Novo Tempo (720p)",
@@ -789,7 +805,7 @@
     "logo": "",
     "url": "http://186.219.52.187/novo_tempo/index.m3u8",
     "quality": "HLS HD",
-    "number": 99
+    "number": 101
   },
   {
     "name": "NTV (720p)",
@@ -797,7 +813,7 @@
     "logo": "",
     "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 100
+    "number": 102
   },
   {
     "name": "O Dia TV (450p)",
@@ -805,7 +821,7 @@
     "logo": "",
     "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 101
+    "number": 103
   },
   {
     "name": "Petlovers TV (720p)",
@@ -813,7 +829,7 @@
     "logo": "",
     "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 102
+    "number": 104
   },
   {
     "name": "Plena TV (720p)",
@@ -821,15 +837,7 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 103
-  },
-  {
-    "name": "Plenitude TV (1080p)",
-    "category": "Variedades",
-    "logo": "",
-    "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8",
-    "quality": "HLS HD",
-    "number": 104
+    "number": 105
   },
   {
     "name": "Primer TV (1080p)",
@@ -837,7 +845,7 @@
     "logo": "",
     "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 105
+    "number": 106
   },
   {
     "name": "RBATV (720p)",
@@ -845,7 +853,7 @@
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 106
+    "number": 107
   },
   {
     "name": "RecordTV",
@@ -853,7 +861,7 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
     "quality": "HLS HD",
-    "number": 107
+    "number": 108
   },
   {
     "name": "RecordTV Sao Paulo (720p)",
@@ -861,7 +869,7 @@
     "logo": "",
     "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8",
     "quality": "HLS HD",
-    "number": 108
+    "number": 109
   },
   {
     "name": "Rede Familia (720p)",
@@ -869,7 +877,7 @@
     "logo": "",
     "url": "http://186.219.52.187/rede_familia/index.m3u8",
     "quality": "HLS HD",
-    "number": 109
+    "number": 110
   },
   {
     "name": "Rede Gospel (1080p)",
@@ -877,7 +885,7 @@
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 110
+    "number": 111
   },
   {
     "name": "Rede Impacto Gospel TV (720p)",
@@ -885,7 +893,7 @@
     "logo": "",
     "url": "https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8",
     "quality": "HLS HD",
-    "number": 111
+    "number": 112
   },
   {
     "name": "Rede Meio Norte (720p)",
@@ -893,7 +901,7 @@
     "logo": "",
     "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
     "quality": "HLS HD",
-    "number": 112
+    "number": 113
   },
   {
     "name": "Rede Minas (720p)",
@@ -901,7 +909,7 @@
     "logo": "",
     "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 113
+    "number": 114
   },
   {
     "name": "Rede NGT (1080p)",
@@ -909,7 +917,7 @@
     "logo": "",
     "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8",
     "quality": "HLS HD",
-    "number": 114
+    "number": 115
   },
   {
     "name": "REDE SBC",
@@ -917,7 +925,7 @@
     "logo": "",
     "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 115
+    "number": 116
   },
   {
     "name": "Rede Seculo 21 (720p)",
@@ -925,7 +933,7 @@
     "logo": "",
     "url": "http://186.219.52.187/seculo21/index.m3u8",
     "quality": "HLS HD",
-    "number": 116
+    "number": 117
   },
   {
     "name": "Rede SPTV (360p)",
@@ -933,7 +941,7 @@
     "logo": "",
     "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 117
+    "number": 118
   },
   {
     "name": "Rede TV! (720p)",
@@ -941,7 +949,7 @@
     "logo": "",
     "url": "http://170.83.16.50/REDE_TV/index.m3u8",
     "quality": "HLS HD",
-    "number": 118
+    "number": 119
   },
   {
     "name": "Rede TV! Mais (720p)",
@@ -949,7 +957,7 @@
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 119
+    "number": 120
   },
   {
     "name": "SESC TV (720p)",
@@ -957,7 +965,7 @@
     "logo": "",
     "url": "http://186.219.52.187/sesc_tv/index.m3u8",
     "quality": "HLS HD",
-    "number": 120
+    "number": 121
   },
   {
     "name": "SIC TV (720p)",
@@ -965,7 +973,7 @@
     "logo": "",
     "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
     "quality": "HLS HD",
-    "number": 121
+    "number": 122
   },
   {
     "name": "SOU TV (720p)",
@@ -973,7 +981,7 @@
     "logo": "",
     "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 122
+    "number": 123
   },
   {
     "name": "STZ TV (1080p)",
@@ -981,7 +989,7 @@
     "logo": "",
     "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 123
+    "number": 124
   },
   {
     "name": "TV Aldeia (720p)",
@@ -989,7 +997,7 @@
     "logo": "",
     "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 124
+    "number": 125
   },
   {
     "name": "TV Aliança Catarinense (720p)",
@@ -997,7 +1005,7 @@
     "logo": "",
     "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 125
+    "number": 126
   },
   {
     "name": "TV Alternativa (410p)",
@@ -1005,7 +1013,7 @@
     "logo": "",
     "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 126
+    "number": 127
   },
   {
     "name": "TV Arapuan (720p)",
@@ -1013,7 +1021,7 @@
     "logo": "",
     "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 127
+    "number": 128
   },
   {
     "name": "TV Bahia (1080i)",
@@ -1021,7 +1029,7 @@
     "logo": "",
     "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
     "quality": "HLS HD",
-    "number": 128
+    "number": 129
   },
   {
     "name": "TV Brusque (720p)",
@@ -1029,7 +1037,7 @@
     "logo": "",
     "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 129
+    "number": 130
   },
   {
     "name": "TV CAJUI WEB",
@@ -1037,7 +1045,7 @@
     "logo": "",
     "url": "https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 130
+    "number": 131
   },
   {
     "name": "TV Camara (720p)",
@@ -1045,7 +1053,7 @@
     "logo": "",
     "url": "http://186.219.52.187/tv_camara/index.m3u8",
     "quality": "HLS HD",
-    "number": 131
+    "number": 132
   },
   {
     "name": "TV Cancao Nova (720p)",
@@ -1053,7 +1061,7 @@
     "logo": "",
     "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
     "quality": "HLS HD",
-    "number": 132
+    "number": 133
   },
   {
     "name": "TV Caravelas (1080p)",
@@ -1061,7 +1069,7 @@
     "logo": "",
     "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 133
+    "number": 134
   },
   {
     "name": "TV Cidade Verde Cuiaba",
@@ -1069,7 +1077,7 @@
     "logo": "",
     "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
     "quality": "HLS HD",
-    "number": 134
+    "number": 135
   },
   {
     "name": "TV Clube (720p)",
@@ -1077,7 +1085,7 @@
     "logo": "",
     "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 135
+    "number": 136
   },
   {
     "name": "TV Curuça (360p)",
@@ -1085,7 +1093,7 @@
     "logo": "",
     "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 136
+    "number": 137
   },
   {
     "name": "TV Difusao (720p)",
@@ -1093,7 +1101,7 @@
     "logo": "",
     "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 137
+    "number": 138
   },
   {
     "name": "TV Evangelizar (720p)",
@@ -1101,7 +1109,7 @@
     "logo": "",
     "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8",
     "quality": "HLS HD",
-    "number": 138
+    "number": 139
   },
   {
     "name": "TV Grande Natal (1080p)",
@@ -1109,7 +1117,7 @@
     "logo": "",
     "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8",
     "quality": "HLS HD",
-    "number": 139
+    "number": 140
   },
   {
     "name": "TV Guarapari (720p)",
@@ -1117,7 +1125,7 @@
     "logo": "",
     "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 140
+    "number": 141
   },
   {
     "name": "TV Guará (720p) [Not 24/7]",
@@ -1125,7 +1133,7 @@
     "logo": "",
     "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 141
+    "number": 142
   },
   {
     "name": "TV Justica (720p)",
@@ -1133,21 +1141,13 @@
     "logo": "",
     "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
     "quality": "HLS HD",
-    "number": 142
+    "number": 143
   },
   {
     "name": "TV Life America (720p)",
     "category": "Variedades",
     "logo": "",
     "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
-    "quality": "HLS HD",
-    "number": 143
-  },
-  {
-    "name": "TV Maanaim (720p) [Not 24/7]",
-    "category": "Variedades",
-    "logo": "",
-    "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8",
     "quality": "HLS HD",
     "number": 144
   },
@@ -1280,20 +1280,12 @@
     "number": 160
   },
   {
-    "name": "TV+Pet",
-    "category": "Variedades",
-    "logo": "",
-    "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
-    "quality": "HLS HD",
-    "number": 161
-  },
-  {
     "name": "TVCOM DF (360p)",
     "category": "Variedades",
     "logo": "",
     "url": "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=",
     "quality": "HLS HD",
-    "number": 162
+    "number": 161
   },
   {
     "name": "TVCOM Maceió (480p)",
@@ -1301,7 +1293,7 @@
     "logo": "",
     "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 163
+    "number": 162
   },
   {
     "name": "TVE RS (1080p)",
@@ -1309,7 +1301,7 @@
     "logo": "",
     "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 164
+    "number": 163
   },
   {
     "name": "TVitapé (720p)",
@@ -1317,7 +1309,7 @@
     "logo": "",
     "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
     "quality": "HLS HD",
-    "number": 165
+    "number": 164
   },
   {
     "name": "TVLatinaSat (720p)",
@@ -1325,7 +1317,7 @@
     "logo": "",
     "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
     "quality": "HLS HD",
-    "number": 166
+    "number": 165
   },
   {
     "name": "TVNBN (720p)",
@@ -1333,7 +1325,7 @@
     "logo": "",
     "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
     "quality": "HLS HD",
-    "number": 167
+    "number": 166
   },
   {
     "name": "UMA TV",
@@ -1341,7 +1333,7 @@
     "logo": "",
     "url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
     "quality": "HLS HD",
-    "number": 168
+    "number": 167
   },
   {
     "name": "UNISUL TV (720p)",
@@ -1349,7 +1341,7 @@
     "logo": "",
     "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=",
     "quality": "HLS HD",
-    "number": 169
+    "number": 168
   },
   {
     "name": "VEJA+ TV (1080p)",
@@ -1357,7 +1349,7 @@
     "logo": "",
     "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
     "quality": "HLS HD",
-    "number": 170
+    "number": 169
   },
   {
     "name": "WooHoo (720p)",
@@ -1365,6 +1357,6 @@
     "logo": "",
     "url": "http://170.83.16.50/WOOHOO/index.m3u8",
     "quality": "HLS HD",
-    "number": 171
+    "number": 170
   }
 ]
